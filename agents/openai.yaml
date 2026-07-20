@@ -1,0 +1,4 @@
+interface:
+  display_name: "PyO3 Coding"
+  short_description: "Plan and implement modern PyO3 integrations"
+  default_prompt: "Use $pyo3-coding to plan and implement this PyO3 task with version-aware APIs and validation."
